@@ -1,7 +1,7 @@
 ---
 name: schematic-guide
 description: 硬件原理图设计前的器件选型、数据手册取证与《原理图指导》文档产出。当用户要求做原理图指导、器件选型、查某器件的手册/引脚/参数、核对 BOM 或网表时使用。
-license: MIT
+license: GPL-3.0-only
 metadata:
   version: "1.1.0"
   requires: datasheet-mcp
