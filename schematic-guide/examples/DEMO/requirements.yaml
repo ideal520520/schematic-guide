@@ -1,5 +1,0 @@
-- block: LDO_3V3
-  input: "3.6~4.2V"
-  output: "3.3V ±2%"
-  current: { typ: "120mA", peak: "200mA" }
-  excludes: ["no PSRR"]
